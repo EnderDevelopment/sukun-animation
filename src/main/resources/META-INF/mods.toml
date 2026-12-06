@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[61,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="sukunatransform"
+version="1.0.0"
+displayName="Sukuna Transformation"
+description="Eat the Cursed Finger of Sukuna to trigger a full transformation cutscene."
+
+[[dependencies.sukunatransform]]
+modId="forge"
+mandatory=true
+versionRange="[61,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.sukunatransform]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.11,)"
+ordering="NONE"
+side="BOTH"
